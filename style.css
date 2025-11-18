@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Lexend:wght@691&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+body{
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+}
+
+.destaque-titulo{
+    color: #FDB822;
+}
+
+.cor3{
+    color: #FDB822;
+}
+
+.apresentacao{
+    margin: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.apresentacao__conteudo{
+    width: 610px;
+}
+
+.apresentacao__conteudo_titulo{
+    font-size: 36px;
+    font-family: "Funnel Sans", sans-serif;
+    
+}
+
+.apresentacao__conteudo_texto{
+    font-size: 24px;
+    font-family: "Funnel Sans", sans-serif;
+}
+
+.btn-amarelo {
+    background-color: #f1c40f;
+    color: #000;
+    font-family: "Funnel Sans", sans-serif;
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-amarelo:hover {
+    background-color: #d4ac0d;
+    transform: scale(1.04);
+}

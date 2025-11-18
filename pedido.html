@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: "Funnel Sans", sans-serif;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #f1c40f;
+            margin-bottom: 35px;
+            font-size: 40px;
+        }
+
+        form {
+            background-color: #1b1b1b;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 450px;
+            margin: auto;
+        }
+
+        label {
+            margin-top: 20px;
+            display: block;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        select, input[type="text"] {
+            margin-top: 8px;
+            width: 100%;
+            padding: 12px;
+            background-color: #111;
+            color: #fff;
+            border: 1px solid #444;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .btn-area {
+            text-align: center;
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Faça seu Pedido</h1>
+
+    <form>
+        <label for="prato">Escolha seu prato:</label>
+        <select id="prato">
+            <option value="strog_apimentado">Strogonoff Apimentado – R$ 60,49</option>
+            <option value="strog_frango">Strogonoff de Frango – R$ 50,99</option>
+        </select>
+
+        <label for="bebida">Bebida:</label>
+        <select id="bebida">
+            <option value="nenhuma">Nenhuma</option>
+            <option value="suco">Suco de Manga – R$ 10,50</option>
+            <option value="coca">Coca-Cola 2L – R$ 12,90</option>
+        </select>
+
+        <label for="sobremesa">Sobremesa:</label>
+        <select id="sobremesa">
+            <option value="nao">Não</option>
+            <option value="bolo">Bolo de Cenoura com Brigadeiro</option>
+        </select>
+
+        <!-- NOVO CAMPO ADICIONADO -->
+        <label for="endereco">Endereço para entrega:</label>
+        <input type="text" id="endereco" placeholder="Rua, número, bairro...">
+
+        <div class="btn-area">
+            <button type="submit" class="btn-amarelo">Confirmar Pedido</button>
+            <a href="index.html" class="btn-amarelo">Voltar</a>
+        </div>
+    </form>
+
+</body>
+</html>
